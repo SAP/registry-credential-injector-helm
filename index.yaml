@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   registry-credential-injector:
   - apiVersion: v2
+    appVersion: v0.4.111
+    created: "2026-11-30T07:25:04.074795782Z"
+    description: A Helm chart for https://github.com/sap/registry-credential-injector
+    digest: ea7104758fe39fdd166a29d81839c7cb92ad13e7ae55c0637d010b6374f47c1a
+    name: registry-credential-injector
+    type: application
+    urls:
+    - https://github.com/SAP/registry-credential-injector-helm/releases/download/0.4.106/registry-credential-injector-0.4.106.tgz
+    version: 0.4.106
+  - apiVersion: v2
     appVersion: v0.4.110
     created: "2026-11-28T15:01:47.760321233Z"
     description: A Helm chart for https://github.com/sap/registry-credential-injector
@@ -1061,4 +1071,4 @@ entries:
     urls:
     - https://github.com/SAP/registry-credential-injector-helm/releases/download/0.4.0/registry-credential-injector-0.4.0.tgz
     version: 0.4.0
-generated: "2026-11-28T15:01:47.759688201Z"
+generated: "2026-11-30T07:25:04.074237615Z"
